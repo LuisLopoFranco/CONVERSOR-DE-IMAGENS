@@ -1,0 +1,1 @@
+('./src', 'src', ['*.py', '*.pyc', '*.pyo', '__pycache__', 'tests'], 'DATA', [])
